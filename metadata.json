@@ -1,0 +1,7 @@
+{
+  "name": "MediGuide AI",
+  "description": "AI-powered medical assistant with 3D purple aesthetics, symptom analysis, and doctor finder.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
